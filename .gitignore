@@ -19,6 +19,11 @@ pnpm-debug.log*
 *.sqlite3
 *.db
 
+# Python bytecode y caché
+__pycache__/
+*.py[cod]
+*$py.class
+
 # Logs del sistema y runtime
 logs/
 *.log
